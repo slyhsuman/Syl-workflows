@@ -1,0 +1,26 @@
+1	name: Hello World 2
+2
+3	# Events
+4
+5	on:
+6	  push:
+7	    branches:
+8	      - main
+9
+10	  pull_request:
+11	    branches:
+12	      - main
+13
+14	  workflow_dispatch:
+15
+16
+17	# Workflow / Jobs
+18
+19	jobs:
+20	  hello:
+21	    runs-on: ubuntu-latest
+22	    steps:
+23	      - uses: actions/checkout@v4
+24	      - name: Hello
+25		run: echo "Hello World 2"
+26		shell: bash
